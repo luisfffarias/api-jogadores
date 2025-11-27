@@ -44,9 +44,6 @@ api-jogadores/
 │ ├── treinoRoutes.js
 │ └── jogoRoutes.js
 │
-├── swagger/
-│ └── swagger.js
-│
 ├── .env
 ├── package.json
 ├── server.js
